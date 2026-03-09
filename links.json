@@ -1,0 +1,68 @@
+{
+    "profile": {
+        "handle": "@daevidgore",
+        "tagline": "Tatuador · Developer",
+        "avatar": "assets/img/profile.png",
+        "email": "daevidgore@gmail.com"
+    },
+    "ga_id": "G-NN4MHHTCDN",
+    "social": [
+        {
+            "platform": "instagram",
+            "url": "https://instagram.com/daevidgore",
+            "label": "Instagram"
+        },
+        {
+            "platform": "tiktok",
+            "url": "https://tiktok.com/@daevidgore",
+            "label": "Tiktok"
+        }
+    ],
+    "links": [
+        {
+            "id": "booking",
+            "type": "booking",
+            "label": "Reservar cita",
+            "sub": "Abre tu app de correo con todo listo",
+            "url": "mailto:daevidgore@gmail.com?subject=Reserva%20de%20cita%20%E2%80%94%20%40daevidgore&body=Hola%20David%2C%0A%0AMe%20gustar%C3%ADa%20reservar%20una%20cita.%20Te%20dejo%20mis%20datos%3A%0A%0A--%20DISE%C3%91O%20--%0AIdea%20%2F%20concepto%3A%0AEstilo%20(blackwork%2C%20realismo%2C%20geom%C3%A9trico...)%3A%0AReferencias%3A%0A%0A--%20TAMA%C3%91O%20Y%20PLACEMENT%20--%0AZona%20del%20cuerpo%3A%0ATama%C3%B1o%20aproximado%20(cm%20x%20cm)%3A%0A%0A--%20DISPONIBILIDAD%20--%0AD%C3%ADas%20preferidos%3A%0AFranja%20horaria%20(ma%C3%B1ana%20%2F%20tarde)%3A%0A%0A--%20SOBRE%20TI%20--%0ANombre%3A%0A%C2%BFEs%20tu%20primer%20tatuaje%3F%3A%0A%C2%BFTienes%20alguna%20alergia%20o%20condici%C3%B3n%20de%20piel%3F%3A%0A%0A%C2%A1Gracias!",
+            "accent": true,
+            "visible": true
+        },
+        {
+            "id": "calculator",
+            "type": "calculator",
+            "label": "Calculadora de Tatuajes",
+            "sub": "calculator.evilgrow.com — 64 países",
+            "url": "https://calculator.evilgrow.com",
+            "accent": false,
+            "visible": true
+        },
+        {
+            "id": "blackbook",
+            "type": "blackbook",
+            "label": "BlackBook",
+            "sub": "Agenda profesional para tatuadores",
+            "url": "https://blackbook.evilgrow.com",
+            "accent": false,
+            "visible": true
+        },
+        {
+            "id": "portfolio",
+            "type": "portfolio",
+            "label": "Portfolio",
+            "sub": "Blackwork · Fine Line · Dark Art",
+            "url": "/portfolio",
+            "accent": false,
+            "visible": true
+        },
+        {
+            "id": "email",
+            "type": "email",
+            "label": "Email",
+            "sub": "daevidgore@gmail.com",
+            "url": "mailto:daevidgore@gmail.com",
+            "accent": false,
+            "visible": true
+        }
+    ]
+}
